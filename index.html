@@ -98,12 +98,23 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
+    .studio {
+      text-align: center;
+      margin: 0 0 0.85rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+      animation: rise 0.9s ease both;
+    }
+
     .brand {
       width: min(88vw, 560px);
       height: auto;
       margin: 0 auto 1.75rem;
       display: block;
-      animation: rise 0.9s ease both;
+      animation: rise 0.9s ease 0.06s both;
       /* Sombra ligera: el drop-shadow fuerte + upscale dejaba el logo borroso */
       filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));
       image-rendering: auto;
@@ -251,6 +262,7 @@
   <header class="hero">
     <div class="scan-beam" aria-hidden="true"></div>
     <div class="wrap">
+      <p class="studio">Genisys Lab</p>
       <img
         class="brand"
         src="assets/hunterscan_logo.png"
