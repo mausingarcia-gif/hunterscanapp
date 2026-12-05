@@ -32,6 +32,36 @@
     a { color: var(--brand); text-underline-offset: 0.18em; }
     a:hover { color: #ffc15e; }
     .wrap { width: min(100% - 2.25rem, var(--max)); margin-inline: auto; }
+    .lang-switch {
+      position: fixed;
+      top: 0.85rem;
+      right: 0.85rem;
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.15rem;
+      padding: 0.2rem;
+      border: 1px solid var(--line);
+      border-radius: 0.35rem;
+      background: rgba(7, 9, 12, 0.72);
+      backdrop-filter: blur(8px);
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: 700 0.78rem/1 "Figtree", sans-serif;
+      letter-spacing: 0.06em;
+      padding: 0.45rem 0.55rem;
+      border-radius: 0.25rem;
+      cursor: pointer;
+    }
+    .lang-switch button:hover { color: var(--ink); }
+    .lang-switch button.is-active {
+      background: rgba(240, 161, 42, 0.18);
+      color: var(--brand);
+    }
     header {
       padding: 1.35rem 0;
       border-bottom: 1px solid var(--line);
@@ -41,6 +71,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
+      padding-right: 5.5rem;
     }
     .top img { height: 28px; width: auto; }
     .top a.home {
@@ -92,10 +123,15 @@
     }
   </style>
 </head>
-<body>
+<body data-page="privacy">
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+
   <header>
     <div class="wrap top">
-      <a href="index.html" aria-label="Hunterscan inicio">
+      <a href="index.html" aria-label="Hunterscan home">
         <img
           src="assets/hunterscan_logo.png"
           srcset="assets/hunterscan_watermark.png 1708w, assets/hunterscan_logo.png 4270w"
@@ -106,123 +142,123 @@
           decoding="async"
         />
       </a>
-      <a class="home" href="index.html">Inicio</a>
+      <a class="home" href="index.html" data-i18n="nav.home">Inicio</a>
     </div>
   </header>
 
   <main class="wrap">
-    <h1>Política de privacidad</h1>
-    <p class="meta">Hunterscan · Genisys Lab · Última actualización: 5 de diciembre de 2026</p>
+    <h1 data-i18n="privacy.h1">Política de privacidad</h1>
+    <p class="meta" data-i18n="privacy.meta">Hunterscan · Genisys Lab · Última actualización: 5 de diciembre de 2026</p>
 
     <div class="note">
-      <p>
+      <p data-i18n="privacy.note">
         Hunterscan identifica el país donde la empresa distribuidora ha
-        <strong>registrado el código de barras</strong> (GS1).
-        Eso <strong>no determina</strong> el origen de los ingredientes ni su fabricación.
+        registrado el código de barras (GS1).
+        Eso no determina el origen de los ingredientes ni su fabricación.
       </p>
     </div>
 
-    <h2>1. Responsable</h2>
-    <p>
+    <h2 data-i18n="privacy.s1.h">1. Responsable</h2>
+    <p data-i18n="privacy.s1.p" data-i18n-html>
       El responsable del tratamiento relacionado con esta aplicación es
       <strong>Genisys Lab</strong> (Hunterscan).
       Contacto:
       <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.
     </p>
 
-    <h2>2. Qué es Hunterscan</h2>
-    <p>
+    <h2 data-i18n="privacy.s2.h">2. Qué es Hunterscan</h2>
+    <p data-i18n="privacy.s2.p">
       Hunterscan es una aplicación móvil que escanea códigos de barras (EAN/UPC)
       y muestra el país de registro GS1 asociado al prefijo del código.
-      El motor de identificación funciona <strong>íntegramente en el dispositivo (offline)</strong>.
+      El motor de identificación funciona íntegramente en el dispositivo (offline).
     </p>
 
-    <h2>3. Sin cuenta y sin recogida de datos personales por Genisys Lab</h2>
-    <p>
-      Hunterscan <strong>no requiere crear una cuenta</strong> ni iniciar sesión.
-      Genisys Lab <strong>no recoge</strong>, a través de la app, nombre, correo,
+    <h2 data-i18n="privacy.s3.h">3. Sin cuenta y sin recogida de datos personales por Genisys Lab</h2>
+    <p data-i18n="privacy.s3.p1">
+      Hunterscan no requiere crear una cuenta ni iniciar sesión.
+      Genisys Lab no recoge, a través de la app, nombre, correo,
       ubicación precisa, contactos ni el historial de códigos escaneados para construir perfiles de usuario.
     </p>
-    <p>
-      Los códigos leídos se procesan <strong>localmente</strong> para mostrar el país GS1.
+    <p data-i18n="privacy.s3.p2">
+      Los códigos leídos se procesan localmente para mostrar el país GS1.
       No enviamos el contenido del código de barras a servidores de Genisys Lab para identificar productos.
     </p>
 
-    <h2>4. Permisos del dispositivo</h2>
+    <h2 data-i18n="privacy.s4.h">4. Permisos del dispositivo</h2>
     <ul>
-      <li>
-        <strong>Cámara:</strong> necesaria para escanear el código de barras.
+      <li data-i18n="privacy.s4.li1">
+        Cámara: necesaria para escanear el código de barras.
         La imagen se usa en tiempo real en el dispositivo; no la almacenamos en servidores de Genisys Lab.
       </li>
-      <li>
-        <strong>Internet:</strong> usada para mostrar anuncios (si están activos) y,
+      <li data-i18n="privacy.s4.li2">
+        Internet: usada para mostrar anuncios (si están activos) y,
         de forma ocasional, para descargar configuración remota no personal
         (por ejemplo, activar/desactivar anuncios o modo mantenimiento).
       </li>
     </ul>
 
-    <h2>5. Publicidad (Google AdMob) e ID de publicidad</h2>
-    <p>
-      La app puede mostrar anuncios mediante <strong>Google AdMob</strong>.
+    <h2 data-i18n="privacy.s5.h">5. Publicidad (Google AdMob) e ID de publicidad</h2>
+    <p data-i18n="privacy.s5.p1">
+      La app puede mostrar anuncios mediante Google AdMob.
       Google puede utilizar identificadores de publicidad del dispositivo y datos técnicos
       para servir y medir anuncios, conforme a sus propias políticas.
     </p>
-    <p>
+    <p data-i18n="privacy.s5.p2">
       Puedes limitar la personalización de anuncios en los ajustes de privacidad de tu dispositivo Android
       (opción de anunciar o ID de publicidad / anuncios personalizados, según la versión del sistema).
     </p>
-    <p>
+    <p data-i18n="privacy.s5.p3" data-i18n-html>
       Más información:
       <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Política de privacidad de Google</a>
       y
       <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer" target="_blank">privacidad en AdMob</a>.
     </p>
 
-    <h2>6. Configuración remota (no personal)</h2>
-    <p>
+    <h2 data-i18n="privacy.s6.h">6. Configuración remota (no personal)</h2>
+    <p data-i18n="privacy.s6.p">
       Hunterscan puede consultar de forma periódica un servicio de configuración
       (feature flags: anuncios activos, mantenimiento, etc.).
       Esa configuración no incluye datos de tu identidad ni el historial de escaneos.
     </p>
 
-    <h2>7. Preferencias locales</h2>
-    <p>
+    <h2 data-i18n="privacy.s7.h">7. Preferencias locales</h2>
+    <p data-i18n="privacy.s7.p">
       Algunas opciones de interfaz (por ejemplo, modo zurdo) se guardan solo en el dispositivo
       mediante almacenamiento local de la app.
     </p>
 
-    <h2>8. Menores</h2>
-    <p>
+    <h2 data-i18n="privacy.s8.h">8. Menores</h2>
+    <p data-i18n="privacy.s8.p">
       Hunterscan no está dirigida a niños. No recopilamos de forma consciente datos personales de menores.
     </p>
 
-    <h2>9. Conservación y seguridad</h2>
-    <p>
+    <h2 data-i18n="privacy.s9.h">9. Conservación y seguridad</h2>
+    <p data-i18n="privacy.s9.p">
       Al no operar una cuenta de usuario ni un historial de escaneos en nuestros servidores,
       no conservamos ese tipo de datos personales.
       Las medidas de seguridad del anuncio y del SDK publicitario dependen de Google.
     </p>
 
-    <h2>10. Tus derechos</h2>
-    <p>
+    <h2 data-i18n="privacy.s10.h">10. Tus derechos</h2>
+    <p data-i18n="privacy.s10.p1">
       Según tu jurisdicción (por ejemplo, RGPD en la UE), puedes solicitar información o ejercer derechos
       relacionados con datos personales. Para Hunterscan, al no gestionar cuentas ni ficheros de escaneos,
       las solicitudes se atienden principalmente respecto a comunicaciones que nos envíes por correo
       y a la información tratada por terceros (p. ej. Google) según sus canales.
     </p>
-    <p>
+    <p data-i18n="privacy.s10.p2" data-i18n-html>
       Contacto:
       <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.
     </p>
 
-    <h2>11. Cambios</h2>
-    <p>
+    <h2 data-i18n="privacy.s11.h">11. Cambios</h2>
+    <p data-i18n="privacy.s11.p">
       Podemos actualizar esta política. La fecha de “Última actualización” refleja la versión vigente.
       El uso continuado de la app tras un cambio relevante implica que has podido revisar el texto actualizado en esta URL.
     </p>
 
-    <h2>12. Contacto</h2>
-    <p>
+    <h2 data-i18n="privacy.s12.h">12. Contacto</h2>
+    <p data-i18n="privacy.s12.p" data-i18n-html>
       Genisys Lab — Hunterscan<br />
       <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />
       Sitio: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>
@@ -233,11 +269,12 @@
     <div class="wrap">
       © <span id="y"></span> Genisys Lab ·
       <a href="index.html">Hunterscan</a> ·
-      <a href="mailto:soporte.genisyslab@gmail.com">Soporte</a>
+      <a href="mailto:soporte.genisyslab@gmail.com" data-i18n="nav.support">Soporte</a>
     </div>
   </footer>
   <script>
     document.getElementById("y").textContent = new Date().getFullYear();
   </script>
+  <script src="assets/i18n.js" defer></script>
 </body>
 </html>

@@ -43,6 +43,37 @@
       margin-inline: auto;
     }
 
+    .lang-switch {
+      position: fixed;
+      top: 0.85rem;
+      right: 0.85rem;
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.15rem;
+      padding: 0.2rem;
+      border: 1px solid var(--line);
+      border-radius: 0.35rem;
+      background: rgba(7, 9, 12, 0.72);
+      backdrop-filter: blur(8px);
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: 700 0.78rem/1 "Figtree", sans-serif;
+      letter-spacing: 0.06em;
+      padding: 0.45rem 0.55rem;
+      border-radius: 0.25rem;
+      cursor: pointer;
+    }
+    .lang-switch button:hover { color: var(--ink); }
+    .lang-switch button.is-active {
+      background: rgba(240, 161, 42, 0.18);
+      color: var(--brand);
+    }
+
     /* —— HERO —— */
     .hero {
       position: relative;
@@ -104,7 +135,6 @@
       margin: 0 auto 1.75rem;
       display: block;
       animation: rise 0.9s ease both;
-      /* Sombra ligera: el drop-shadow fuerte + upscale dejaba el logo borroso */
       filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));
       image-rendering: auto;
       -webkit-backface-visibility: hidden;
@@ -247,7 +277,12 @@
     footer a:hover { color: var(--brand); }
   </style>
 </head>
-<body>
+<body data-page="home">
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+
   <header class="hero">
     <div class="scan-beam" aria-hidden="true"></div>
     <div class="wrap">
@@ -262,14 +297,14 @@
         decoding="async"
         fetchpriority="high"
       />
-      <h1>Procedencia registral GS1, en tu bolsillo</h1>
-      <p class="lead">
+      <h1 data-i18n="hero.h1">Procedencia registral GS1, en tu bolsillo</h1>
+      <p class="lead" data-i18n="hero.lead">
         Escanea el código de barras y conoce el país donde se registró.
         Offline, sin cuenta y sin inventar el origen del producto.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="privacy.html">Política de privacidad</a>
-        <a class="btn btn-ghost" href="#como-funciona">Cómo funciona</a>
+        <a class="btn btn-primary" href="privacy.html" data-i18n="hero.ctaPrivacy">Política de privacidad</a>
+        <a class="btn btn-ghost" href="#como-funciona" data-i18n="hero.ctaHow">Cómo funciona</a>
       </div>
     </div>
   </header>
@@ -277,27 +312,27 @@
   <main>
     <section id="como-funciona">
       <div class="wrap">
-        <p class="eyebrow">Producto</p>
-        <h2>Qué hace Hunterscan</h2>
-        <p class="prose">
-          Hunterscan lee el prefijo GS1 del código de barras (EAN/UPC) <strong>en el propio dispositivo</strong>
+        <p class="eyebrow" data-i18n="product.eyebrow">Producto</p>
+        <h2 data-i18n="product.h2">Qué hace Hunterscan</h2>
+        <p class="prose" data-i18n="product.prose">
+          Hunterscan lee el prefijo GS1 del código de barras (EAN/UPC) en el propio dispositivo
           y muestra el país de la organización de registro. No consulta catálogos de productos ni crea perfiles de usuario.
         </p>
         <div class="facts">
           <div class="fact">
-            <h3>100&nbsp;% offline para el escaneo</h3>
-            <p>La identificación GS1 no necesita cuenta ni envío del código a nuestros servidores.</p>
+            <h3 data-i18n="product.offline.h3">100% offline para el escaneo</h3>
+            <p data-i18n="product.offline.p">La identificación GS1 no necesita cuenta ni envío del código a nuestros servidores.</p>
           </div>
           <div class="fact">
-            <h3>Aviso legal claro</h3>
-            <p>
-              El resultado indica el país de <strong>registro del código de barras</strong>,
+            <h3 data-i18n="product.legal.h3">Aviso legal claro</h3>
+            <p data-i18n="product.legal.p">
+              El resultado indica el país de registro del código de barras,
               no el origen de los ingredientes ni el lugar de fabricación del producto.
             </p>
           </div>
           <div class="fact">
-            <h3>Genisys Lab</h3>
-            <p>Desarrollado y publicado por Genisys Lab.</p>
+            <h3 data-i18n="product.lab.h3">Genisys Lab</h3>
+            <p data-i18n="product.lab.p">Desarrollado y publicado por Genisys Lab.</p>
           </div>
         </div>
       </div>
@@ -305,9 +340,9 @@
 
     <section id="contacto">
       <div class="wrap">
-        <p class="eyebrow">Contacto</p>
-        <h2>Soporte</h2>
-        <p class="prose">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
+        <h2 data-i18n="contact.h2">Soporte</h2>
+        <p class="prose" data-i18n="contact.prose" data-i18n-html>
           ¿Dudas sobre la app o la privacidad?
           Escríbenos a
           <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.
@@ -318,9 +353,9 @@
 
   <footer>
     <div class="wrap">
-      <nav aria-label="Pie">
-        <a href="privacy.html">Privacidad</a>
-        <a href="mailto:soporte.genisyslab@gmail.com">Soporte</a>
+      <nav aria-label="Footer">
+        <a href="privacy.html" data-i18n="nav.privacy">Privacidad</a>
+        <a href="mailto:soporte.genisyslab@gmail.com" data-i18n="nav.support">Soporte</a>
       </nav>
       <div>© <span id="y"></span> Genisys Lab · Hunterscan</div>
     </div>
@@ -328,5 +363,6 @@
   <script>
     document.getElementById("y").textContent = new Date().getFullYear();
   </script>
+  <script src="assets/i18n.js" defer></script>
 </body>
 </html>
