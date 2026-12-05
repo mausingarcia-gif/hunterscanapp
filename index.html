@@ -99,11 +99,17 @@
     }
 
     .brand {
-      width: min(92vw, 720px);
+      width: min(88vw, 560px);
+      height: auto;
       margin: 0 auto 1.75rem;
       display: block;
       animation: rise 0.9s ease both;
-      filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.55));
+      /* Sombra ligera: el drop-shadow fuerte + upscale dejaba el logo borroso */
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));
+      image-rendering: auto;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      transform: translateZ(0);
     }
 
     .hero h1 {
@@ -247,10 +253,14 @@
     <div class="wrap">
       <img
         class="brand"
-        src="assets/hunterscan_watermark.png"
-        width="720"
-        height="160"
+        src="assets/hunterscan_logo.png"
+        srcset="assets/hunterscan_watermark.png 1708w, assets/hunterscan_logo.png 4270w"
+        sizes="(max-width: 600px) 88vw, 560px"
+        width="560"
+        height="113"
         alt="Hunterscan"
+        decoding="async"
+        fetchpriority="high"
       />
       <h1>Procedencia registral GS1, en tu bolsillo</h1>
       <p class="lead">
