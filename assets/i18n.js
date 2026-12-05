@@ -6,7 +6,7 @@
       "meta.home":
         "Hunterscan identifica el país de registro GS1 del código de barras. Escaneo offline, sin cuenta. Por Genisys Lab.",
       "meta.privacy":
-        "Política de privacidad de Hunterscan (Genisys Lab): escaneo offline, AdMob y datos del dispositivo.",
+        "Política de privacidad de Hunterscan (Genisys Lab): escaneo offline, AdMob, Supabase y datos del dispositivo.",
       "title.home": "Hunterscan — Genisys Lab",
       "title.privacy": "Política de privacidad — Hunterscan",
       "nav.home": "Inicio",
@@ -32,14 +32,16 @@
       "product.lab.p": "Desarrollado y publicado por Genisys Lab.",
       "contact.eyebrow": "Contacto",
       "contact.h2": "Soporte",
+      "contact.prose":
+        '¿Dudas sobre la app o la privacidad? Escríbenos a <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
       "privacy.h1": "Política de privacidad",
       "privacy.meta":
         "Hunterscan · Genisys Lab · Última actualización: 5 de diciembre de 2026",
       "privacy.note":
-        "Hunterscan identifica el país donde la empresa distribuidora ha registrado el código de barras (GS1). Eso no determina el origen de los ingredientes ni su fabricación.",
+        "Hunterscan identifica el país donde la empresa ha registrado el código de barras (GS1). Eso no determina el origen de los ingredientes ni su fabricación.",
       "privacy.s1.h": "1. Responsable",
       "privacy.s1.p":
-        'El responsable del tratamiento relacionado con esta aplicación es <strong>Genisys Lab</strong> (Hunterscan). Contacto: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
+        'El responsable del tratamiento relacionado con Hunterscan es <strong>Genisys Lab</strong> (editor de la aplicación). Contacto de privacidad y soporte: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>. Para ejercer derechos o solicitar datos de identificación del responsable, usa ese correo con el asunto «Privacidad / RGPD — Hunterscan».',
       "privacy.s2.h": "2. Qué es Hunterscan",
       "privacy.s2.p":
         "Hunterscan es una aplicación móvil que escanea códigos de barras (EAN/UPC) y muestra el país de registro GS1 asociado al prefijo del código. El motor de identificación funciona íntegramente en el dispositivo (offline).",
@@ -57,41 +59,46 @@
       "privacy.s5.p1":
         "La app puede mostrar anuncios mediante Google AdMob. Google puede utilizar identificadores de publicidad del dispositivo y datos técnicos para servir y medir anuncios, conforme a sus propias políticas.",
       "privacy.s5.p2":
-        "Puedes limitar la personalización de anuncios en los ajustes de privacidad de tu dispositivo Android (opción de anunciar o ID de publicidad / anuncios personalizados, según la versión del sistema).",
+        "Puedes limitar la personalización de anuncios en los ajustes de privacidad de tu dispositivo Android (ajustes de anuncios / ID de publicidad / anuncios personalizados, según la versión del sistema).",
       "privacy.s5.p3":
         'Más información: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Política de privacidad de Google</a> y <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer" target="_blank">privacidad en AdMob</a>.',
-      "privacy.s6.h": "6. Configuración remota (no personal)",
+      "privacy.s5.p4":
+        "Base jurídica (UE): el tratamiento ligado a la publicidad lo realiza Google como proveedor independiente según sus políticas y, cuando aplique, el consentimiento o las opciones de privacidad del sistema Android. Genisys Lab no construye perfiles publicitarios propios.",
+      "privacy.s6.h": "6. Configuración remota (Supabase)",
       "privacy.s6.p":
-        "Hunterscan puede consultar de forma periódica un servicio de configuración (feature flags: anuncios activos, mantenimiento, etc.). Esa configuración no incluye datos de tu identidad ni el historial de escaneos.",
-      "privacy.s7.h": "7. Preferencias locales",
+        "Hunterscan puede consultar de forma periódica un backend de configuración en Supabase (opciones remotas: anuncios activos, mantenimiento, identificadores de anuncios, etc.). Esa configuración no incluye tu identidad ni el historial de escaneos. La consulta puede implicar el tratamiento de datos técnicos de conexión por el proveedor (p. ej. dirección IP) fuera del Espacio Económico Europeo, con las salvaguardas que ofrezca ese proveedor.",
+      "privacy.s7.h": "7. Preferencias locales (app)",
       "privacy.s7.p":
-        "Algunas opciones de interfaz (por ejemplo, modo zurdo) se guardan solo en el dispositivo mediante almacenamiento local de la app.",
-      "privacy.s8.h": "8. Menores",
+        "Algunas opciones de interfaz (por ejemplo, modo zurdo e idioma de la app) se guardan solo en el dispositivo mediante almacenamiento local.",
+      "privacy.s8.h": "8. Sitio web hunterscanapp.com",
       "privacy.s8.p":
-        "Hunterscan no está dirigida a niños. No recopilamos de forma consciente datos personales de menores.",
-      "privacy.s9.h": "9. Conservación y seguridad",
+        "Este sitio es estático (GitHub Pages). No usa cookies de analítica ni formularios. Solo puede guardar en el navegador la preferencia de idioma (localStorage). Las tipografías se sirven desde el propio dominio; no se cargan fuentes desde servidores de Google al visitar la web.",
+      "privacy.s9.h": "9. Menores",
       "privacy.s9.p":
-        "Al no operar una cuenta de usuario ni un historial de escaneos en nuestros servidores, no conservamos ese tipo de datos personales. Las medidas de seguridad del anuncio y del SDK publicitario dependen de Google.",
-      "privacy.s10.h": "10. Tus derechos",
-      "privacy.s10.p1":
-        "Según tu jurisdicción (por ejemplo, RGPD en la UE), puedes solicitar información o ejercer derechos relacionados con datos personales. Para Hunterscan, al no gestionar cuentas ni ficheros de escaneos, las solicitudes se atienden principalmente respecto a comunicaciones que nos envíes por correo y a la información tratada por terceros (p. ej. Google) según sus canales.",
-      "privacy.s10.p2":
+        "Hunterscan no está dirigida a niños. No recopilamos de forma consciente datos personales de menores.",
+      "privacy.s10.h": "10. Conservación y seguridad",
+      "privacy.s10.p":
+        "Al no operar una cuenta de usuario ni un historial de escaneos en nuestros servidores, no conservamos ese tipo de datos personales. Las medidas de seguridad del anuncio y del SDK publicitario dependen de Google; las del backend de configuración, de Supabase.",
+      "privacy.s11.h": "11. Tus derechos",
+      "privacy.s11.p1":
+        "Según tu jurisdicción (por ejemplo, RGPD en la UE), puedes solicitar información o ejercer derechos relacionados con datos personales (acceso, rectificación, oposición, limitación, portabilidad, etc.). Para Hunterscan, al no gestionar cuentas ni ficheros de escaneos, las solicitudes se atienden principalmente respecto a comunicaciones que nos envíes por correo y a la información tratada por terceros (Google, Supabase) según sus canales.",
+      "privacy.s11.p2":
         'Contacto: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
-      "privacy.s11.h": "11. Cambios",
-      "privacy.s11.p":
-        "Podemos actualizar esta política. La fecha de “Última actualización” refleja la versión vigente. El uso continuado de la app tras un cambio relevante implica que has podido revisar el texto actualizado en esta URL.",
-      "privacy.s12.h": "12. Contacto",
+      "privacy.s11.p3":
+        'Los residentes en la UE pueden presentar una reclamación ante la autoridad de control de su Estado miembro. En España: <a href="https://www.aepd.es/" rel="noopener noreferrer" target="_blank">Agencia Española de Protección de Datos (AEPD)</a>.',
+      "privacy.s12.h": "12. Cambios",
       "privacy.s12.p":
+        "Podemos actualizar esta política. La fecha de «Última actualización» refleja la versión vigente. Te recomendamos revisarla en esta URL cuando haya cambios relevantes.",
+      "privacy.s13.h": "13. Contacto",
+      "privacy.s13.p":
         'Genisys Lab — Hunterscan<br /><a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />Sitio: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>',
-      "contact.prose":
-        '¿Dudas sobre la app o la privacidad? Escríbenos a <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
       "lang.label": "Idioma",
     },
     en: {
       "meta.home":
         "Hunterscan identifies the GS1 registration country of a barcode. Offline scanning, no account. By Genisys Lab.",
       "meta.privacy":
-        "Hunterscan (Genisys Lab) privacy policy: offline scanning, AdMob, and device data.",
+        "Hunterscan (Genisys Lab) privacy policy: offline scanning, AdMob, Supabase, and device data.",
       "title.home": "Hunterscan — Genisys Lab",
       "title.privacy": "Privacy policy — Hunterscan",
       "nav.home": "Home",
@@ -100,7 +107,7 @@
       "nav.how": "How it works",
       "hero.h1": "GS1 registration origin, in your pocket",
       "hero.lead":
-        "Scan the barcode and see the country where it was registered. Offline, no account, and no made-up product origin.",
+        "Scan the barcode and see the country where it was registered. Offline, no account, and no claim about the product’s true origin.",
       "hero.ctaPrivacy": "Privacy policy",
       "hero.ctaHow": "How it works",
       "product.eyebrow": "Product",
@@ -123,10 +130,10 @@
       "privacy.meta":
         "Hunterscan · Genisys Lab · Last updated: December 5, 2026",
       "privacy.note":
-        "Hunterscan identifies the country where the distributing company registered the barcode (GS1). That does not determine the origin of ingredients or their manufacture.",
+        "Hunterscan identifies the country where the company registered the barcode (GS1). That does not determine the origin of ingredients or their manufacture.",
       "privacy.s1.h": "1. Controller",
       "privacy.s1.p":
-        'The controller for processing related to this app is <strong>Genisys Lab</strong> (Hunterscan). Contact: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
+        'The controller for processing related to Hunterscan is <strong>Genisys Lab</strong> (app publisher). Privacy and support contact: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>. To exercise rights or request controller identification details, use that address with the subject “Privacy / GDPR — Hunterscan”.',
       "privacy.s2.h": "2. What Hunterscan is",
       "privacy.s2.p":
         "Hunterscan is a mobile app that scans barcodes (EAN/UPC) and shows the GS1 registration country linked to the code prefix. Identification runs entirely on the device (offline).",
@@ -144,31 +151,38 @@
       "privacy.s5.p1":
         "The app may show ads via Google AdMob. Google may use device advertising identifiers and technical data to serve and measure ads under its own policies.",
       "privacy.s5.p2":
-        "You can limit ad personalization in your Android privacy settings (ads / advertising ID options, depending on system version).",
+        "You can limit ad personalization in your Android privacy settings (ads / advertising ID / personalized ads options, depending on system version).",
       "privacy.s5.p3":
         'More information: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer" target="_blank">AdMob privacy</a>.',
-      "privacy.s6.h": "6. Remote configuration (non-personal)",
+      "privacy.s5.p4":
+        "Legal basis (EU): advertising-related processing is carried out by Google as an independent provider under its policies and, where applicable, consent or Android privacy settings. Genisys Lab does not build its own advertising profiles.",
+      "privacy.s6.h": "6. Remote configuration (Supabase)",
       "privacy.s6.p":
-        "Hunterscan may periodically fetch a configuration service (feature flags: ads active, maintenance, etc.). That configuration does not include your identity or scan history.",
-      "privacy.s7.h": "7. Local preferences",
+        "Hunterscan may periodically fetch a configuration backend on Supabase (remote options: ads active, maintenance, ad unit IDs, etc.). That configuration does not include your identity or scan history. The request may involve processing of technical connection data by the provider (e.g. IP address) outside the European Economic Area, subject to that provider’s safeguards.",
+      "privacy.s7.h": "7. Local preferences (app)",
       "privacy.s7.p":
-        "Some UI options (for example left-handed mode) are stored only on the device via local app storage.",
-      "privacy.s8.h": "8. Children",
+        "Some UI options (for example left-handed mode and app language) are stored only on the device via local storage.",
+      "privacy.s8.h": "8. Website hunterscanapp.com",
       "privacy.s8.p":
-        "Hunterscan is not directed at children. We do not knowingly collect personal data from minors.",
-      "privacy.s9.h": "9. Retention and security",
+        "This site is static (GitHub Pages). It does not use analytics cookies or forms. It may only store your language preference in the browser (localStorage). Fonts are served from this domain; the site does not load fonts from Google servers when you visit.",
+      "privacy.s9.h": "9. Children",
       "privacy.s9.p":
-        "Because we do not run user accounts or scan history on our servers, we do not retain that kind of personal data. Ad and SDK security measures depend on Google.",
-      "privacy.s10.h": "10. Your rights",
-      "privacy.s10.p1":
-        "Depending on your jurisdiction (for example GDPR in the EU), you may request information or exercise rights related to personal data. For Hunterscan, since we do not manage accounts or scan files, requests mainly cover emails you send us and data processed by third parties (e.g. Google) through their channels.",
-      "privacy.s10.p2":
+        "Hunterscan is not directed at children. We do not knowingly collect personal data from minors.",
+      "privacy.s10.h": "10. Retention and security",
+      "privacy.s10.p":
+        "Because we do not run user accounts or scan history on our servers, we do not retain that kind of personal data. Ad and SDK security measures depend on Google; configuration backend security depends on Supabase.",
+      "privacy.s11.h": "11. Your rights",
+      "privacy.s11.p1":
+        "Depending on your jurisdiction (for example GDPR in the EU), you may request information or exercise rights related to personal data (access, rectification, objection, restriction, portability, etc.). For Hunterscan, since we do not manage accounts or scan files, requests mainly cover emails you send us and data processed by third parties (Google, Supabase) through their channels.",
+      "privacy.s11.p2":
         'Contact: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
-      "privacy.s11.h": "11. Changes",
-      "privacy.s11.p":
-        "We may update this policy. The “Last updated” date reflects the current version. Continued use of the app after a material change means you have had the chance to review the updated text at this URL.",
-      "privacy.s12.h": "12. Contact",
+      "privacy.s11.p3":
+        'EU residents may lodge a complaint with their member-state supervisory authority. In Spain: <a href="https://www.aepd.es/" rel="noopener noreferrer" target="_blank">Spanish Data Protection Agency (AEPD)</a>.',
+      "privacy.s12.h": "12. Changes",
       "privacy.s12.p":
+        "We may update this policy. The “Last updated” date reflects the current version. Please review it at this URL when material changes are published.",
+      "privacy.s13.h": "13. Contact",
+      "privacy.s13.p":
         'Genisys Lab — Hunterscan<br /><a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />Site: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>',
       "lang.label": "Language",
     },
@@ -187,6 +201,7 @@
     lang = lang === "es" ? "es" : "en";
     var dict = T[lang];
     document.documentElement.lang = lang;
+    document.documentElement.setAttribute("data-lang", lang);
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n");
       if (dict[k] == null) return;
@@ -203,6 +218,20 @@
     }
     document.title =
       page === "privacy" ? dict["title.privacy"] : dict["title.home"];
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    var ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogTitle) {
+      ogTitle.setAttribute(
+        "content",
+        page === "privacy" ? dict["title.privacy"] : dict["title.home"]
+      );
+    }
+    if (ogDesc) {
+      ogDesc.setAttribute(
+        "content",
+        page === "privacy" ? dict["meta.privacy"] : dict["meta.home"]
+      );
+    }
     document.querySelectorAll("[data-lang]").forEach(function (btn) {
       btn.setAttribute(
         "aria-pressed",
@@ -210,6 +239,9 @@
       );
       btn.classList.toggle("is-active", btn.getAttribute("data-lang") === lang);
     });
+    var group = document.querySelector(".lang-switch");
+    if (group) group.setAttribute("aria-label", dict["lang.label"]);
+    document.documentElement.classList.add("i18n-ready");
     try {
       localStorage.setItem(KEY, lang);
     } catch (e) {}
