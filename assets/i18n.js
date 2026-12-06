@@ -36,7 +36,7 @@
         '¿Dudas sobre la app o la privacidad? Escríbenos a <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
       "privacy.h1": "Política de privacidad",
       "privacy.meta":
-        "Hunterscan · Genisys Lab · Última actualización: 5 de diciembre de 2026",
+        "Hunterscan · Genisys Lab · Última actualización: 6 de diciembre de 2026",
       "privacy.note":
         "Hunterscan identifica el país donde la empresa ha registrado el código de barras (GS1). Eso no determina el origen de los ingredientes ni su fabricación.",
       "privacy.s1.h": "1. Responsable",
@@ -50,11 +50,13 @@
         "Hunterscan no requiere crear una cuenta ni iniciar sesión. Genisys Lab no recoge, a través de la app, nombre, correo, ubicación precisa, contactos ni el historial de códigos escaneados para construir perfiles de usuario.",
       "privacy.s3.p2":
         "Los códigos leídos se procesan localmente para mostrar el país GS1. No enviamos el contenido del código de barras a servidores de Genisys Lab para identificar productos.",
+      "privacy.s3.p3":
+        "Enriquecimiento opcional: tras un código EAN/UPC válido, si hay conexión, la app puede consultar en segundo plano las bases abiertas Open Food Facts, Open Beauty Facts y Open Products Facts para ver si existe una ficha pública. Si hay coincidencia, puedes abrirla en el navegador. También puedes buscar el código en Google. Eso no sustituye el resultado GS1 ni crea un historial en servidores de Genisys Lab. Puedes ignorar esos botones; sin red o sin coincidencia, el flujo normal no cambia.",
       "privacy.s4.h": "4. Permisos del dispositivo",
       "privacy.s4.li1":
         "Cámara: necesaria para escanear el código de barras. La imagen se usa en tiempo real en el dispositivo; no la almacenamos en servidores de Genisys Lab.",
       "privacy.s4.li2":
-        "Internet: usada para mostrar anuncios (si están activos) y, de forma ocasional, para descargar configuración remota no personal (por ejemplo, activar/desactivar anuncios o modo mantenimiento).",
+        "Internet: usada para anuncios (si están activos), configuración remota no personal (Supabase) y, de forma opcional, consultas a Open*Facts tras un escaneo válido.",
       "privacy.s5.h": "5. Publicidad (Google AdMob) e ID de publicidad",
       "privacy.s5.p1":
         "La app puede mostrar anuncios mediante Google AdMob. Google puede utilizar identificadores de publicidad del dispositivo y datos técnicos para servir y medir anuncios, conforme a sus propias políticas.",
@@ -128,7 +130,7 @@
         'Questions about the app or privacy? Email us at <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
       "privacy.h1": "Privacy policy",
       "privacy.meta":
-        "Hunterscan · Genisys Lab · Last updated: December 5, 2026",
+        "Hunterscan · Genisys Lab · Last updated: December 6, 2026",
       "privacy.note":
         "Hunterscan identifies the country where the company registered the barcode (GS1). That does not determine the origin of ingredients or their manufacture.",
       "privacy.s1.h": "1. Controller",
@@ -142,11 +144,13 @@
         "Hunterscan does not require creating an account or signing in. Through the app, Genisys Lab does not collect name, email, precise location, contacts, or scan history to build user profiles.",
       "privacy.s3.p2":
         "Scanned codes are processed locally to show the GS1 country. We do not send barcode contents to Genisys Lab servers to identify products.",
+      "privacy.s3.p3":
+        "Optional enrichment: after a valid EAN/UPC, if online, the app may query in the background the open databases Open Food Facts, Open Beauty Facts and Open Products Facts to see whether a public product page exists. If there is a match, you can open it in the browser. You can also search the code on Google. That does not replace the GS1 result and does not create scan history on Genisys Lab servers. You can ignore those buttons; without network or without a match, the normal flow is unchanged.",
       "privacy.s4.h": "4. Device permissions",
       "privacy.s4.li1":
         "Camera: required to scan the barcode. The image is used in real time on the device; we do not store it on Genisys Lab servers.",
       "privacy.s4.li2":
-        "Internet: used to show ads (if enabled) and occasionally to download non-personal remote configuration (for example enabling/disabling ads or maintenance mode).",
+        "Internet: used for ads (if enabled), non-personal remote configuration (Supabase), and optionally Open*Facts queries after a valid scan.",
       "privacy.s5.h": "5. Advertising (Google AdMob) and advertising ID",
       "privacy.s5.p1":
         "The app may show ads via Google AdMob. Google may use device advertising identifiers and technical data to serve and measure ads under its own policies.",

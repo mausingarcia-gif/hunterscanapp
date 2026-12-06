@@ -175,7 +175,7 @@
 
   <main class="wrap">
     <h1 data-i18n="privacy.h1">Política de privacidad</h1>
-    <p class="meta" data-i18n="privacy.meta">Hunterscan · Genisys Lab · Última actualización: 5 de diciembre de 2026</p>
+    <p class="meta" data-i18n="privacy.meta">Hunterscan · Genisys Lab · Última actualización: 6 de diciembre de 2026</p>
 
     <div class="note">
       <p data-i18n="privacy.note">
@@ -209,6 +209,12 @@
       Los códigos leídos se procesan localmente para mostrar el país GS1.
       No enviamos el contenido del código de barras a servidores de Genisys Lab para identificar productos.
     </p>
+    <p data-i18n="privacy.s3.p3">
+      Enriquecimiento opcional: tras un código EAN/UPC válido, si hay conexión, la app puede consultar en segundo plano
+      las bases abiertas Open Food Facts, Open Beauty Facts y Open Products Facts.
+      Si hay coincidencia, puedes abrir la ficha en el navegador; también puedes buscar el código en Google.
+      Eso no sustituye el resultado GS1 ni crea historial en servidores de Genisys Lab.
+    </p>
 
     <h2 data-i18n="privacy.s4.h">4. Permisos del dispositivo</h2>
     <ul>
@@ -217,9 +223,8 @@
         La imagen se usa en tiempo real en el dispositivo; no la almacenamos en servidores de Genisys Lab.
       </li>
       <li data-i18n="privacy.s4.li2">
-        Internet: usada para mostrar anuncios (si están activos) y,
-        de forma ocasional, para descargar configuración remota no personal
-        (por ejemplo, activar/desactivar anuncios o modo mantenimiento).
+        Internet: usada para anuncios (si están activos), configuración remota no personal (Supabase)
+        y, de forma opcional, consultas a Open*Facts tras un escaneo válido.
       </li>
     </ul>
 
