@@ -51,7 +51,7 @@
       "privacy.s3.p2":
         "Los códigos leídos se procesan localmente para mostrar el país GS1. No enviamos el contenido del código de barras a servidores de Genisys Lab para identificar productos.",
       "privacy.s3.p3":
-        "Enriquecimiento opcional: tras un código EAN/UPC válido, si hay conexión, la app puede consultar en segundo plano las bases abiertas Open Food Facts, Open Beauty Facts y Open Products Facts para ver si existe una ficha pública. Si hay coincidencia, puedes abrirla en el navegador. También puedes buscar el código en Google. Eso no sustituye el resultado GS1 ni crea un historial en servidores de Genisys Lab. Puedes ignorar esos botones; sin red o sin coincidencia, el flujo normal no cambia.",
+        "Enriquecimiento opcional: tras un código EAN/UPC válido (también si un QR contiene ese GTIN; los QR sin código de producto se ignoran), si hay conexión, la app puede consultar en segundo plano las bases abiertas Open Food Facts, Open Beauty Facts y Open Products Facts para ver si existe una ficha pública. Si hay coincidencia, puedes abrirla en el navegador. También puedes buscar el código en Google. Eso no sustituye el resultado GS1 ni crea un historial en servidores de Genisys Lab. Puedes ignorar esos botones; sin red o sin coincidencia, el flujo normal no cambia.",
       "privacy.s4.h": "4. Permisos del dispositivo",
       "privacy.s4.li1":
         "Cámara: necesaria para escanear el código de barras. La imagen se usa en tiempo real en el dispositivo; no la almacenamos en servidores de Genisys Lab.",
@@ -145,7 +145,7 @@
       "privacy.s3.p2":
         "Scanned codes are processed locally to show the GS1 country. We do not send barcode contents to Genisys Lab servers to identify products.",
       "privacy.s3.p3":
-        "Optional enrichment: after a valid EAN/UPC, if online, the app may query in the background the open databases Open Food Facts, Open Beauty Facts and Open Products Facts to see whether a public product page exists. If there is a match, you can open it in the browser. You can also search the code on Google. That does not replace the GS1 result and does not create scan history on Genisys Lab servers. You can ignore those buttons; without network or without a match, the normal flow is unchanged.",
+        "Optional enrichment: after a valid EAN/UPC (also if a QR contains that GTIN; QRs without a product code are ignored), if online, the app may query in the background the open databases Open Food Facts, Open Beauty Facts and Open Products Facts to see whether a public product page exists. If there is a match, you can open it in the browser. You can also search the code on Google. That does not replace the GS1 result and does not create scan history on Genisys Lab servers. You can ignore those buttons; without network or without a match, the normal flow is unchanged.",
       "privacy.s4.h": "4. Device permissions",
       "privacy.s4.li1":
         "Camera: required to scan the barcode. The image is used in real time on the device; we do not store it on Genisys Lab servers.",
