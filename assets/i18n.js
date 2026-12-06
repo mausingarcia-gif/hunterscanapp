@@ -21,7 +21,7 @@
       "product.eyebrow": "Producto",
       "product.h2": "Qué hace Hunterscan",
       "product.prose":
-        "Hunterscan lee el prefijo GS1 del código de barras (EAN/UPC) en el propio dispositivo y muestra el país de la organización de registro. No consulta catálogos de productos ni crea perfiles de usuario.",
+        "Hunterscan lee el prefijo GS1 del código de barras (EAN/UPC) en el propio dispositivo y muestra el país de la organización de registro. El resultado GS1 es offline y no crea perfiles de usuario. De forma opcional, con conexión, puede ofrecerte abrir una ficha pública Open*Facts o buscar el código en Google.",
       "product.offline.h3": "100% offline para el escaneo",
       "product.offline.p":
         "La identificación GS1 no necesita cuenta ni envío del código a nuestros servidores.",
@@ -51,7 +51,7 @@
       "privacy.s3.p2":
         "Los códigos leídos se procesan localmente para mostrar el país GS1. No enviamos el contenido del código de barras a servidores de Genisys Lab para identificar productos.",
       "privacy.s3.p3":
-        "Enriquecimiento opcional: tras un código EAN/UPC válido (también si un QR contiene ese GTIN; los QR sin código de producto se ignoran), si hay conexión, la app puede consultar en segundo plano las bases abiertas Open Food Facts, Open Beauty Facts y Open Products Facts para ver si existe una ficha pública. Si hay coincidencia, puedes abrirla en el navegador. También puedes buscar el código en Google. Eso no sustituye el resultado GS1 ni crea un historial en servidores de Genisys Lab. Puedes ignorar esos botones; sin red o sin coincidencia, el flujo normal no cambia.",
+        "Enriquecimiento opcional: tras un código EAN/UPC válido, si hay conexión, la app puede enviar ese código (GTIN) en segundo plano a las bases abiertas Open Food Facts, Open Beauty Facts y Open Products Facts para comprobar si existe una ficha pública. Si hay coincidencia, puedes abrirla en el navegador; también puedes buscar el código en Google (se abre el navegador a tu petición). Eso no sustituye el resultado GS1 ni crea un historial en servidores de Genisys Lab. Puedes ignorar esos botones; sin red o sin coincidencia, el flujo normal no cambia.",
       "privacy.s4.h": "4. Permisos del dispositivo",
       "privacy.s4.li1":
         "Cámara: necesaria para escanear el código de barras. La imagen se usa en tiempo real en el dispositivo; no la almacenamos en servidores de Genisys Lab.",
@@ -68,7 +68,7 @@
         "Base jurídica (UE): el tratamiento ligado a la publicidad lo realiza Google como proveedor independiente según sus políticas y, cuando aplique, el consentimiento o las opciones de privacidad del sistema Android. Genisys Lab no construye perfiles publicitarios propios.",
       "privacy.s6.h": "6. Configuración remota (Supabase)",
       "privacy.s6.p":
-        "Hunterscan puede consultar de forma periódica un backend de configuración en Supabase (opciones remotas: anuncios activos, mantenimiento, identificadores de anuncios, etc.). Esa configuración no incluye tu identidad ni el historial de escaneos. La consulta puede implicar el tratamiento de datos técnicos de conexión por el proveedor (p. ej. dirección IP) fuera del Espacio Económico Europeo, con las salvaguardas que ofrezca ese proveedor.",
+        "Hunterscan puede consultar de forma periódica un backend de configuración en Supabase (opciones remotas: anuncios activos, mantenimiento, identificadores de anuncios, y flags de enriquecimiento opcional Open*Facts / búsqueda en Google, etc.). Esa configuración no incluye tu identidad ni el historial de escaneos. La consulta puede implicar el tratamiento de datos técnicos de conexión por el proveedor (p. ej. dirección IP) fuera del Espacio Económico Europeo, con las salvaguardas que ofrezca ese proveedor.",
       "privacy.s7.h": "7. Preferencias locales (app)",
       "privacy.s7.p":
         "Algunas opciones de interfaz (por ejemplo, modo zurdo e idioma de la app) se guardan solo en el dispositivo mediante almacenamiento local.",
@@ -83,7 +83,7 @@
         "Al no operar una cuenta de usuario ni un historial de escaneos en nuestros servidores, no conservamos ese tipo de datos personales. Las medidas de seguridad del anuncio y del SDK publicitario dependen de Google; las del backend de configuración, de Supabase.",
       "privacy.s11.h": "11. Tus derechos",
       "privacy.s11.p1":
-        "Según tu jurisdicción (por ejemplo, RGPD en la UE), puedes solicitar información o ejercer derechos relacionados con datos personales (acceso, rectificación, oposición, limitación, portabilidad, etc.). Para Hunterscan, al no gestionar cuentas ni ficheros de escaneos, las solicitudes se atienden principalmente respecto a comunicaciones que nos envíes por correo y a la información tratada por terceros (Google, Supabase) según sus canales.",
+        "Según tu jurisdicción (por ejemplo, RGPD en la UE), puedes solicitar información o ejercer derechos relacionados con datos personales (acceso, rectificación, oposición, limitación, portabilidad, etc.). Para Hunterscan, al no gestionar cuentas ni ficheros de escaneos, las solicitudes se atienden principalmente respecto a comunicaciones que nos envíes por correo y a la información tratada por terceros (Google AdMob/búsqueda, Supabase, Open*Facts) según sus canales.",
       "privacy.s11.p2":
         'Contacto: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
       "privacy.s11.p3":
@@ -115,7 +115,7 @@
       "product.eyebrow": "Product",
       "product.h2": "What Hunterscan does",
       "product.prose":
-        "Hunterscan reads the GS1 prefix of a barcode (EAN/UPC) on your device and shows the registration organization country. It does not look up product catalogs or build user profiles.",
+        "Hunterscan reads the GS1 prefix of a barcode (EAN/UPC) on your device and shows the registration organization country. The GS1 result is offline and does not build user profiles. Optionally, when online, it may offer to open a public Open*Facts product page or search the code on Google.",
       "product.offline.h3": "100% offline for scanning",
       "product.offline.p":
         "GS1 identification needs no account and does not send the code to our servers.",
@@ -145,7 +145,7 @@
       "privacy.s3.p2":
         "Scanned codes are processed locally to show the GS1 country. We do not send barcode contents to Genisys Lab servers to identify products.",
       "privacy.s3.p3":
-        "Optional enrichment: after a valid EAN/UPC (also if a QR contains that GTIN; QRs without a product code are ignored), if online, the app may query in the background the open databases Open Food Facts, Open Beauty Facts and Open Products Facts to see whether a public product page exists. If there is a match, you can open it in the browser. You can also search the code on Google. That does not replace the GS1 result and does not create scan history on Genisys Lab servers. You can ignore those buttons; without network or without a match, the normal flow is unchanged.",
+        "Optional enrichment: after a valid EAN/UPC, if online, the app may send that code (GTIN) in the background to the open databases Open Food Facts, Open Beauty Facts and Open Products Facts to check whether a public product page exists. If there is a match, you can open it in the browser; you can also search the code on Google (the browser opens at your request). That does not replace the GS1 result and does not create scan history on Genisys Lab servers. You can ignore those buttons; without network or without a match, the normal flow is unchanged.",
       "privacy.s4.h": "4. Device permissions",
       "privacy.s4.li1":
         "Camera: required to scan the barcode. The image is used in real time on the device; we do not store it on Genisys Lab servers.",
@@ -162,7 +162,7 @@
         "Legal basis (EU): advertising-related processing is carried out by Google as an independent provider under its policies and, where applicable, consent or Android privacy settings. Genisys Lab does not build its own advertising profiles.",
       "privacy.s6.h": "6. Remote configuration (Supabase)",
       "privacy.s6.p":
-        "Hunterscan may periodically fetch a configuration backend on Supabase (remote options: ads active, maintenance, ad unit IDs, etc.). That configuration does not include your identity or scan history. The request may involve processing of technical connection data by the provider (e.g. IP address) outside the European Economic Area, subject to that provider’s safeguards.",
+        "Hunterscan may periodically fetch a configuration backend on Supabase (remote options: ads active, maintenance, ad unit IDs, and optional Open*Facts / Google search enrichment flags, etc.). That configuration does not include your identity or scan history. The request may involve processing of technical connection data by the provider (e.g. IP address) outside the European Economic Area, subject to that provider’s safeguards.",
       "privacy.s7.h": "7. Local preferences (app)",
       "privacy.s7.p":
         "Some UI options (for example left-handed mode and app language) are stored only on the device via local storage.",
@@ -177,7 +177,7 @@
         "Because we do not run user accounts or scan history on our servers, we do not retain that kind of personal data. Ad and SDK security measures depend on Google; configuration backend security depends on Supabase.",
       "privacy.s11.h": "11. Your rights",
       "privacy.s11.p1":
-        "Depending on your jurisdiction (for example GDPR in the EU), you may request information or exercise rights related to personal data (access, rectification, objection, restriction, portability, etc.). For Hunterscan, since we do not manage accounts or scan files, requests mainly cover emails you send us and data processed by third parties (Google, Supabase) through their channels.",
+        "Depending on your jurisdiction (for example GDPR in the EU), you may request information or exercise rights related to personal data (access, rectification, objection, restriction, portability, etc.). For Hunterscan, since we do not manage accounts or scan files, requests mainly cover emails you send us and data processed by third parties (Google AdMob/search, Supabase, Open*Facts) through their channels.",
       "privacy.s11.p2":
         'Contact: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
       "privacy.s11.p3":
