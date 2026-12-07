@@ -43,8 +43,8 @@
       --bg-2: #10151c;
       --ink: #f2f5f8;
       --muted: #9aa7b5;
-      --brand: #f96c13;
-      --brand-deep: #c24f0a;
+      --brand: #d4923a;
+      --brand-deep: #a66d22;
       --line: rgba(242, 245, 248, 0.12);
       --cyan: #4fc3f7;
       --max: 68rem;
@@ -58,14 +58,14 @@
       font-family: "Figtree", system-ui, sans-serif;
       color: var(--ink);
       background:
-        radial-gradient(1200px 600px at 70% -10%, rgba(249, 108, 19, 0.18), transparent 55%),
+        radial-gradient(1200px 600px at 70% -10%, rgba(212, 146, 58, 0.10), transparent 55%),
         radial-gradient(900px 500px at -10% 20%, rgba(79, 195, 247, 0.08), transparent 50%),
         linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 55%, #0a0e13 100%);
       min-height: 100vh;
     }
 
     a { color: var(--brand); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-    a:hover { color: #ffc15e; }
+    a:hover { color: #e0b06a; }
 
     .wrap {
       width: min(100% - 2.5rem, var(--max));
@@ -99,7 +99,7 @@
     }
     .lang-switch button:hover { color: var(--ink); }
     .lang-switch button.is-active {
-      background: rgba(249, 108, 19, 0.18);
+      background: rgba(212, 146, 58, 0.16);
       color: var(--brand);
     }
 
@@ -217,17 +217,17 @@
     .btn:hover { transform: translateY(-1px); }
 
     .btn-primary {
-      background: var(--brand);
-      color: #14110b;
+      background: var(--brand-deep);
+      color: var(--ink);
     }
-    .btn-primary:hover { background: #ffb84a; color: #14110b; }
+    .btn-primary:hover { background: var(--brand); color: #14110b; }
 
     .btn-ghost {
       background: transparent;
       color: var(--ink);
       border-color: var(--line);
     }
-    .btn-ghost:hover { border-color: rgba(249, 108, 19, 0.55); color: var(--brand); }
+    .btn-ghost:hover { border-color: rgba(212, 146, 58, 0.45); color: var(--brand); }
 
     section {
       padding: 4.5rem 0;
