@@ -7,10 +7,14 @@
         "Hunterscan identifica el país de registro GS1 del código de barras. Escaneo offline, sin cuenta. Por Genisys Lab.",
       "meta.privacy":
         "Política de privacidad de Hunterscan (Genisys Lab): escaneo offline, AdMob, Supabase y datos del dispositivo.",
+      "meta.terms":
+        "Términos del servicio de Hunterscan (Genisys Lab): uso de la app, GS1, anuncios y limitaciones.",
       "title.home": "Hunterscan — Genisys Lab",
       "title.privacy": "Política de privacidad — Hunterscan",
+      "title.terms": "Términos del servicio — Hunterscan",
       "nav.home": "Inicio",
       "nav.privacy": "Privacidad",
+      "nav.terms": "Términos",
       "nav.support": "Soporte",
       "nav.how": "Cómo funciona",
       "hero.h1": "Procedencia registral GS1, en tu bolsillo",
@@ -94,6 +98,39 @@
       "privacy.s13.h": "13. Contacto",
       "privacy.s13.p":
         'Genisys Lab — Hunterscan<br /><a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />Sitio: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>',
+      "terms.h1": "Términos del servicio",
+      "terms.meta":
+        "Hunterscan · Genisys Lab · Última actualización: 8 de diciembre de 2026",
+      "terms.note":
+        "Al usar Hunterscan aceptas estos términos. Si no estás de acuerdo, no uses la aplicación.",
+      "terms.s1.h": "1. Quién ofrece el servicio",
+      "terms.s1.p":
+        'Hunterscan es una aplicación de <strong>Genisys Lab</strong>. Contacto: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
+      "terms.s2.h": "2. Qué es Hunterscan",
+      "terms.s2.p":
+        "Hunterscan identifica el país de registro GS1 asociado a un código de barras (EAN/UPC) mediante procesamiento local en el dispositivo. De forma opcional, con conexión, puede ofrecer enlaces a fichas públicas Open*Facts o a una búsqueda en Google.",
+      "terms.s3.h": "3. Uso permitido",
+      "terms.s3.li1":
+        "Uso personal o profesional razonable para consultar procedencia registral GS1.",
+      "terms.s3.li2":
+        "No uses la app para actividades ilegales, engañosas o que vulneren derechos de terceros.",
+      "terms.s3.li3":
+        "No intentes alterar, interferir o abusar de la app, anuncios o infraestructura asociada.",
+      "terms.s4.h": "4. Aviso sobre el resultado GS1",
+      "terms.s4.p":
+        "El resultado indica el país de la organización de registro del código, no necesariamente el origen de los ingredientes ni el lugar de fabricación del producto. La información se ofrece “tal cual”, sin garantía de exactitud absoluta frente a cambios de catálogo o códigos no estándar.",
+      "terms.s5.h": "5. Anuncios y servicios de terceros",
+      "terms.s5.p":
+        'La app puede mostrar anuncios (p. ej. Google AdMob) y consultar configuración remota o fichas de terceros. Esos servicios se rigen por sus propias condiciones. La privacidad se detalla en <a href="privacy.html">hunterscanapp.com/privacy.html</a>.',
+      "terms.s6.h": "6. Disponibilidad y cambios",
+      "terms.s6.p":
+        "Podemos actualizar la app, desactivar funciones remotas o modificar estos términos. La fecha de actualización de esta página indica la versión vigente.",
+      "terms.s7.h": "7. Limitación de responsabilidad",
+      "terms.s7.p":
+        "En la medida permitida por la ley aplicable, Genisys Lab no responde de daños indirectos, pérdida de datos o decisiones tomadas únicamente a partir del resultado mostrado por la app. Nada en estos términos limita derechos imperativos del consumidor.",
+      "terms.s8.h": "8. Contacto",
+      "terms.s8.p":
+        'Genisys Lab — Hunterscan<br /><a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />Sitio: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>',
       "lang.label": "Idioma",
     },
     en: {
@@ -101,10 +138,14 @@
         "Hunterscan identifies the GS1 registration country of a barcode. Offline scanning, no account. By Genisys Lab.",
       "meta.privacy":
         "Hunterscan (Genisys Lab) privacy policy: offline scanning, AdMob, Supabase, and device data.",
+      "meta.terms":
+        "Hunterscan (Genisys Lab) terms of service: app use, GS1 results, ads, and limitations.",
       "title.home": "Hunterscan — Genisys Lab",
       "title.privacy": "Privacy policy — Hunterscan",
+      "title.terms": "Terms of service — Hunterscan",
       "nav.home": "Home",
       "nav.privacy": "Privacy",
+      "nav.terms": "Terms",
       "nav.support": "Support",
       "nav.how": "How it works",
       "hero.h1": "GS1 registration origin, in your pocket",
@@ -188,6 +229,39 @@
       "privacy.s13.h": "13. Contact",
       "privacy.s13.p":
         'Genisys Lab — Hunterscan<br /><a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />Site: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>',
+      "terms.h1": "Terms of service",
+      "terms.meta":
+        "Hunterscan · Genisys Lab · Last updated: December 8, 2026",
+      "terms.note":
+        "By using Hunterscan you accept these terms. If you disagree, do not use the app.",
+      "terms.s1.h": "1. Who provides the service",
+      "terms.s1.p":
+        'Hunterscan is an app by <strong>Genisys Lab</strong>. Contact: <a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a>.',
+      "terms.s2.h": "2. What Hunterscan is",
+      "terms.s2.p":
+        "Hunterscan identifies the GS1 registration country linked to a barcode (EAN/UPC) via on-device processing. Optionally, when online, it may offer links to public Open*Facts pages or a Google search.",
+      "terms.s3.h": "3. Allowed use",
+      "terms.s3.li1":
+        "Reasonable personal or professional use to check GS1 registration country.",
+      "terms.s3.li2":
+        "Do not use the app for illegal or deceptive activity, or to infringe third-party rights.",
+      "terms.s3.li3":
+        "Do not attempt to alter, interfere with, or abuse the app, ads, or related infrastructure.",
+      "terms.s4.h": "4. Notice about the GS1 result",
+      "terms.s4.p":
+        "The result shows the barcode registration organization country, not necessarily ingredient origin or manufacturing location. Information is provided as-is, without absolute accuracy guarantees for catalog changes or non-standard codes.",
+      "terms.s5.h": "5. Ads and third-party services",
+      "terms.s5.p":
+        'The app may show ads (e.g. Google AdMob) and fetch remote configuration or third-party product pages. Those services have their own terms. Privacy details: <a href="privacy.html">hunterscanapp.com/privacy.html</a>.',
+      "terms.s6.h": "6. Availability and changes",
+      "terms.s6.p":
+        "We may update the app, disable remote features, or change these terms. The update date on this page is the current version.",
+      "terms.s7.h": "7. Limitation of liability",
+      "terms.s7.p":
+        "To the extent allowed by applicable law, Genisys Lab is not liable for indirect damages, data loss, or decisions based solely on the app result. Nothing here limits mandatory consumer rights.",
+      "terms.s8.h": "8. Contact",
+      "terms.s8.p":
+        'Genisys Lab — Hunterscan<br /><a href="mailto:soporte.genisyslab@gmail.com">soporte.genisyslab@gmail.com</a><br />Site: <a href="https://hunterscanapp.com/">https://hunterscanapp.com/</a>',
       "lang.label": "Language",
     },
   };
@@ -214,28 +288,21 @@
     });
     var meta = document.querySelector('meta[name="description"]');
     var page = document.body.getAttribute("data-page") || "home";
-    if (meta) {
-      meta.setAttribute(
-        "content",
-        page === "privacy" ? dict["meta.privacy"] : dict["meta.home"]
-      );
+    var metaKey = "meta.home";
+    var titleKey = "title.home";
+    if (page === "privacy") {
+      metaKey = "meta.privacy";
+      titleKey = "title.privacy";
+    } else if (page === "terms") {
+      metaKey = "meta.terms";
+      titleKey = "title.terms";
     }
-    document.title =
-      page === "privacy" ? dict["title.privacy"] : dict["title.home"];
+    if (meta) meta.setAttribute("content", dict[metaKey]);
+    document.title = dict[titleKey];
     var ogTitle = document.querySelector('meta[property="og:title"]');
     var ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogTitle) {
-      ogTitle.setAttribute(
-        "content",
-        page === "privacy" ? dict["title.privacy"] : dict["title.home"]
-      );
-    }
-    if (ogDesc) {
-      ogDesc.setAttribute(
-        "content",
-        page === "privacy" ? dict["meta.privacy"] : dict["meta.home"]
-      );
-    }
+    if (ogTitle) ogTitle.setAttribute("content", dict[titleKey]);
+    if (ogDesc) ogDesc.setAttribute("content", dict[metaKey]);
     document.querySelectorAll("[data-lang]").forEach(function (btn) {
       btn.setAttribute(
         "aria-pressed",
